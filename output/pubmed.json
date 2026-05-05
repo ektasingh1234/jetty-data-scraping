@@ -1,0 +1,28 @@
+[
+    {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/38234721/",
+        "source_type": "pubmed",
+        "author": "Ziemek J, Hoge N, Woodward KF, Doerfler E, Bradywood A, Pletcher A, Flaxman AD, Iribarren S",
+        "published_date": "2023 Dec 29",
+        "language": "en",
+        "region": "Unknown",
+        "topic_tags": [
+            "Healthcare"
+        ],
+        "content_chunks": [
+            "1. Res Sq [Preprint]. 2023 Dec 29:rs.3.rs-3817903. doi: 10.21203/rs.3.rs-3817903/v1. Stakeholder perspectives on factors influencing acute care patient outcomes: A qualitative approach to model refinement. Ziemek J(1), Hoge N(1), Woodward KF(1), Doerfler E(1), Bradywood A(2), Pletcher A(3), Flaxman AD(3), Iribarren S(1). Author information: (1)University of Washington School of Nursing. (2)Washington State Board of Nursing. (3)University of Washington Institute for Health Metrics and Evaluation. Update in BMC Health Serv Res. 2024 Jul 12;24(1):805. doi: 10.1186/s12913-024-11271-x. BACKGROUND: Health systems have long been interested in the best practices for staffing in the acute care setting. Studies on staffing often focus on registered nurses and nurse-to-patient staffing ratios. There are fewer studies on the relationship between interprofessional team members or contextual factors such as hospital and community characteristics and patient outcomes. This qualitative study aimed to refine a causal model by soliciting hospital stakeholder feedback on staffing and patient outcomes. METHODS: We conducted a qualitative study using semi-structured interviews and thematic analysis to understand hospital stakeholder perspectives and their experiences of factors that affect acute care inpatient outcomes. Interviews were conducted in 2022 with 38 hospital stakeholders representing 19 hospitals across Washington State. RESULTS: Findings support a model of characteristics impacting patient outcomes",
+            "to include the complex and interconnected relationships between community, hospital, patient, and staffing characteristics. Within the model, patient characteristics are nested into hospital characteristics, and in turn these were nested within community characteristics to highlight the importance of setting and context when evaluating outcomes. Together, these factors influenced both staff characteristics and patient outcomes, while these two categories also share a direct relationship. CONCLUSION: Findings can be applied to hospitals and health systems across the globe to examine how external factors such as community resource availability impact care delivery. Future research should expand on this work with specific attention to how staffing changes and interprofessional team composition can improve patient outcomes. DOI: 10.21203/rs.3.rs-3817903/v1 PMCID: PMC10793493 PMID: 38234721 Conflict of interest statement: Competing Interests: None to declare"
+        ],
+        "journal": "Res Sq",
+        "trust_score": 0.7,
+        "trust_breakdown": {
+            "author_credibility": 0.15,
+            "domain_authority": 0.25,
+            "recency": 0.05,
+            "medical_disclaimer": 0.15,
+            "citation_count": 0.1
+        },
+        "trust_explanation": "High domain authority, Medical disclaimer present",
+        "data_quality": "high"
+    }
+]

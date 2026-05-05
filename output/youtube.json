@@ -1,0 +1,50 @@
+[
+    {
+        "source_url": "https://www.youtube.com/watch?v=aircAruvnKk",
+        "source_type": "youtube",
+        "author": "3Blue1Brown",
+        "published_date": "Unknown",
+        "region": "Unknown",
+        "topic_tags": [
+            "YouTube",
+            "AI"
+        ],
+        "trust_score": 0.63,
+        "content_chunks": [
+            "Transcript not available"
+        ],
+        "trust_breakdown": {
+            "author_credibility": 0.3,
+            "domain_authority": 0.25,
+            "recency": 0.05,
+            "medical_disclaimer": 0.0,
+            "citation_count": 0.03
+        },
+        "trust_explanation": "High domain authority, Trusted author/source",
+        "data_quality": "high"
+    },
+    {
+        "source_url": "https://www.youtube.com/watch?v=ukzFI9rgwfU",
+        "source_type": "youtube",
+        "author": "Simplilearn",
+        "published_date": "Unknown",
+        "region": "Unknown",
+        "topic_tags": [
+            "YouTube",
+            "AI"
+        ],
+        "trust_score": 0.48,
+        "content_chunks": [
+            "Transcript not available"
+        ],
+        "trust_breakdown": {
+            "author_credibility": 0.15,
+            "domain_authority": 0.25,
+            "recency": 0.05,
+            "medical_disclaimer": 0.0,
+            "citation_count": 0.03
+        },
+        "trust_explanation": "High domain authority",
+        "data_quality": "high"
+    }
+]
