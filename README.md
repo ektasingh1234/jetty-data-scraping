@@ -1,4 +1,7 @@
 #  Data Scraping & Trust Score System
+### Multi-Source Reliability Scoring Pipeline (Blogs • YouTube • PubMed)
+
+---
 
 ##  Overview
 This project implements a **multi-source data ingestion and reliability scoring pipeline** designed for AI-driven applications.
@@ -7,51 +10,58 @@ It collects data from multiple sources, extracts structured metadata, evaluates 
 
 ---
 
+##  Live Demo
+Run the dashboard locally to explore results:
+
+http://localhost:8000/report.html
+
+---
+
 ##  Objective
 To simulate a real-world system that:
-- Aggregates data from multiple sources
-- Extracts and structures metadata
-- Computes a trust score
-- Provides explainable outputs for analysis
+- Aggregates data from multiple sources  
+- Extracts and structures metadata  
+- Computes a trust score  
+- Provides explainable outputs for analysis  
 
 ---
 
 ##  Data Sources
 The system collects data from:
 
--  Blogs (technical & health articles)
-- YouTube (educational videos)
-- PubMed (research papers)
+-  Blogs (technical & health articles)  
+-  YouTube (educational videos)  
+-  PubMed (research papers)  
 
 ---
 
-##  System Architecture
+## System Architecture
 
 Scrapers → Processing → Tagging → Trust Scoring → JSON Output → Dashboard
 
 ---
 
-## Pipeline Workflow
+##  Pipeline Workflow
 
 ### 1. Data Scraping
 - Extracts:
-  - Author
-  - Publication date
-  - Content
-  - Source URL
+  - Author  
+  - Publication date  
+  - Content  
+  - Source URL  
 
 ### 2. Data Processing
-- Language detection
-- Text chunking
-- Metadata cleaning
+- Language detection  
+- Text chunking  
+- Metadata cleaning  
 
 ### 3. Tagging System
 Assigns tags like:
-- AI
-- Healthcare
-- Data Science
-- Research
-- Technology
+- AI  
+- Healthcare  
+- Data Science  
+- Research  
+- Technology  
 
 ### 4. Trust Score Calculation
 
@@ -74,7 +84,7 @@ Author Score + Domain Score + Recency + Citation + Disclaimer
 
 ---
 
-## Output
+##  Output
 
 ### Dataset
 - scraped_data.json → combined dataset  
@@ -84,6 +94,7 @@ Author Score + Domain Score + Recency + Citation + Disclaimer
 
 ### Dashboard
 - report.html  
+
 Includes:
 - Source cards  
 - Trust scores  
@@ -95,7 +106,7 @@ Includes:
 ##  Dashboard Features
 
 - Color-coded trust scores  
-- High / Medium / Low indicators  
+- 🟢 High / 🟡 Medium / 🔴 Low indicators  
 - Clickable source links  
 - Topic tags  
 - Visual comparison chart  
@@ -152,7 +163,7 @@ jetty_assignment/
 
 ---
 
-##  Unique Highlights
+## Unique Highlights
 
 - Multi-source data ingestion  
 - Explainable trust scoring  
@@ -178,6 +189,5 @@ https://github.com/ektasingh1234/jetty-data-scraping
 
 ---
 
-## Author
-
-Ekta Singh
+##  Built By
+Ekta Singh • Data Reliability & AI Systems
